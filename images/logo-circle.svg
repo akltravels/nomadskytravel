@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <style>
+      .bordeaux { fill: #8B0000; }
+      .teal { fill: #0A6F84; }
+      .beige { fill: #EAD7C3; }
+      .ink { fill: #0F1B2A; }
+      .white { fill: #ffffff; }
+      .ring { fill:none; stroke:#EAD7C3; stroke-width:20; }
+      .sw { stroke:#ffffff; stroke-width:10; fill:none; }
+    </style>
+  </defs>
+  <circle cx="512" cy="512" r="480" class="ring"/>
+  <circle cx="512" cy="512" r="470" class="white"/>
+  <rect x="110" y="680" width="804" height="110" rx="60" class="teal"/>
+  <rect x="170" y="650" width="684" height="30" rx="25" fill="#DDECF3"/>
+  <path class="bordeaux" d="M110,540 L300,290 L420,520 L560,270 L710,520 L914,540 Z"/>
+  <path class="white" d="M360,300 L430,360 L485,320 L570,390 L640,360 L700,400 L700,280 L360,280 Z"/>
+  <rect x="110" y="520" width="804" height="30" rx="20" class="beige"/>
+  <g>
+    <rect x="170" y="520" width="340" height="160" class="teal" stroke="#ffffff" stroke-width="10"/>
+    <rect x="200" y="560" width="70" height="120" class="white"/>
+    <path d="M150,520 A260,220 0 0 1 530,520 L510,520 A240,200 0 0 0 170,520 Z" class="teal" stroke="#ffffff" stroke-width="10"/>
+    <rect x="270" y="560" width="220" height="16" class="beige"/>
+  </g>
+  <g>
+    <rect x="610" y="560" width="280" height="120" rx="24" class="teal" stroke="#ffffff" stroke-width="10"/>
+    <polygon points="660,580 820,580 860,630 660,630" class="white"/>
+    <circle cx="700" cy="680" r="28" class="ink"/>
+    <circle cx="820" cy="680" r="28" class="ink"/>
+    <circle cx="700" cy="680" r="12" class="white"/>
+    <circle cx="820" cy="680" r="12" class="white"/>
+  </g>
+  <g class="ink" stroke="#0F1B2A" stroke-width="8">
+    <circle cx="915" cy="595" r="16" stroke="none"/>
+    <line x1="915" y1="595" x2="915" y2="665"/>
+    <line x1="915" y1="630" x2="890" y2="680"/>
+    <line x1="915" y1="630" x2="940" y2="680"/>
+    <line x1="915" y1="615" x2="955" y2="655" stroke-width="6"/>
+    <circle cx="960" cy="600" r="14" stroke="none"/>
+    <line x1="960" y1="600" x2="960" y2="665"/>
+    <line x1="960" y1="630" x2="940" y2="675"/>
+    <line x1="960" y1="630" x2="980" y2="675"/>
+  </g>
+</svg>

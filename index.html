@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="kg" class="no-js">
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nomad Sky TRAVEL</title>
+  <meta name="description" content="Nomad Sky TRAVEL — уникальные туры по Кыргызстану. Иссык-Куль, Сон-Куль, Кел-Суу и больше. Индивидуальные маршруты с локальными гидами." />
+
+ 
+  <!-- Open Graph / SEO -->
+  <meta property="og:title" content="Nomad Sky TRAVEL — туры по Кыргызстану" />
+  <meta property="og:description" content="Иссык-Куль, Сон-Куль, Кел-Суу и другие уникальные места Кыргызстана. Индивидуальные туры с локальными гидами." />
+  <meta property="og:image" content="https://nomadskytravel.vip/images/hero.jpg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nomadskytravel.vip" />
+  <link rel="canonical" href="https://nomadskytravel.vip" />
+  <meta name="theme-color" content="#9A031E" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/app.css">
+
+  <!-- Preload hero for faster LCP -->
+  <link rel="preload" as="image" href="images/hero.webp">
+
+  <!-- Theme bootstrap (чтобы не мигала тема) -->
+  <script>
+    (function () {
+      var saved = localStorage.getItem('theme') || 'cool';
+      if (saved !== 'warm') document.documentElement.setAttribute('data-theme', saved);
+    })();
+  </script>
+
+  <!-- Мини-стили: панель предпочтений (тема + язык) и размеры лого -->
+  <style>
+    .prefs{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 16px}
+    .prefs .theme-switch,.prefs .lang-switch{display:flex;gap:8px;flex-wrap:wrap}
+    .prefs .theme-btn,.prefs .lang-btn{padding:6px 10px;border:1px solid var(--cl-line);border-radius:10px;background:#fff;cursor:pointer}
+    .prefs .lang-btn.active,.prefs .theme-btn.active{background:var(--cl-sand);border-color:var(--cl-sand);font-weight:600}
+    .navbar .lang-switch{display:none !important}
+    .menu .lang-row{display:none !important}
+    .brand img{height:56px;width:auto}
+    @media (max-width:860px){
+      .prefs{padding:8px 12px}
+      .prefs .theme-btn,.prefs .lang-btn{font-size:12px}
+      .brand img{height:40px}
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Side ethno ribbons -->
+  <div class="ethno-side left"></div>
+  <div class="ethno-side right"></div>
+
+  <!-- Content wrapper so ribbons don't overlap content -->
+  <div class="ethno-wrap">
+
+<header class="navbar" id="top">
+  <div class="row container">
+    <a href="#home" class="brand">
+      <picture>
+        <source srcset="images/logo-circle-256.webp 256w, images/logo-circle.webp 768w" type="image/webp">
+        <img src="images/logo-circle.png"
+             srcset="images/logo-circle-256.png 256w, images/logo-circle.png 768w"
+             sizes="(max-width:860px) 40px, 56px"
+             alt="Nomad Sky TRAVEL Logo"
+             width="56" height="56" loading="eager" decoding="async">
+      </picture>
+      <span class="title">Nomad Sky TRAVEL</span>
+    </a>
+
+    <!-- Burger (mobile) -->
+    <button class="burger" aria-label="Menu" aria-controls="main-menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+
+    <!-- Horizontal menu -->
+    <nav class="menu" id="main-menu">
+      <a href="#home"    class="lang" data-kg="Башкы бет"           data-ru="Главная"            data-en="Home">Home</a>
+      <a href="#private" class="lang" data-kg="Жеке турлар"         data-ru="Индивидуальные туры" data-en="Private Tours">Private Tours</a>
+      <a href="#tours"   class="lang" data-kg="Биздин турлар"       data-ru="Наши туры"          data-en="Our Tours">Our Tours</a>
+      <a href="#faq"     class="lang" data-kg="Суроо-жооптор"       data-ru="Вопрос-ответ"       data-en="FAQ">FAQ</a>
+      <a href="#gallery" class="lang" data-kg="Галерея"             data-ru="Галерея"            data-en="Gallery">Gallery</a>
+      <a href="#booking" class="lang" data-kg="Брондоо"             data-ru="Бронирование"       data-en="Booking">Booking</a>
+      <a href="#reviews" class="lang" data-kg="Пикирлер"            data-ru="Отзывы"             data-en="Reviews">Reviews</a>
+      <a href="#about"   class="lang" data-kg="Биз жөнүндө"         data-ru="О нас"              data-en="About Us">About Us</a>
+      <a href="#contact" class="lang" data-kg="Байланыш"            data-ru="Контакты"           data-en="Contacts">Contacts</a>
+    </nav>
+  </div>
+</header>
+
+    <!-- Theme + Language -->
+    <div class="prefs">
+      <div class="theme-switch">
+        <button class="theme-btn" data-theme="cool">Cool</button>
+        <button class="theme-btn" data-theme="sunset">Sunset</button>
+        <button class="theme-btn" data-theme="dark">Dark</button>
+        <button class="theme-btn" data-theme="warm">Warm</button>
+      </div>
+
+      <div class="lang-switch" aria-label="Language">
+        <button class="lang-btn" data-lang="kg">Кыргызча</button>
+        <button class="lang-btn" data-lang="ru">Русский</button>
+        <button class="lang-btn" data-lang="en">English</button>
+      </div>
+    </div>
+
+    <!-- Top ornament -->
+    <div class="ornament" aria-hidden="true">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none" style="width:100%;height:60px">
+        <path fill="#8B0000" d="M0,100 C360,20 1080,180 1440,60 L1440,0 L0,0 Z"></path>
+      </svg>
+    </div>
+
+    <main>
+
+<!-- Hero -->
+<section id="home" class="section hero fade-in">
+  <div class="grid">
+    <div>
+      <h1 data-kg="Nomad Sky TRAVEL сайтына кош келиңиз!" data-ru="Добро пожаловать в Nomad Sky TRAVEL!" data-en="Welcome to Nomad Sky TRAVEL!">Welcome to Nomad Sky TRAVEL!</h1>
+      <p class="lead" data-kg="Кыргызстандын көчмөн жандуу руху менен таанышыңыз." data-ru="Откройте для себя кочевую душу Кыргызстана." data-en="Discover the nomadic soul of Kyrgyzstan.">Discover the nomadic soul of Kyrgyzstan.</p>
+      <div class="cta">
+        <a href="#tours" class="btn" data-kg="Биздин турлар" data-ru="Наши туры" data-en="Our Tours">Our Tours</a>
+        <a href="#booking" class="btn ghost" data-kg="Брондоо" data-ru="Бронирование" data-en="Book now">Book now</a>
+      </div>
+    </div>
+    <div class="photo">
+      <picture>
+        <source srcset="images/hero.webp" type="image/webp">
+        <img src="images/hero.jpg"
+             alt="Mountain lake in Kyrgyzstan"
+             width="1600" height="900"
+             fetchpriority="high" loading="eager" decoding="async">
+      </picture>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="section fade-in">
+  <h2 data-kg="Биз жөнүндө" data-ru="О нас" data-en="About Us">Биз жөнүндө</h2>
+  <p data-kg="Биз экөөбүз жаш үй-бүлөбүз жана ар дайым алдыга умтулабыз. Сүйүүнү, саякатты жана мекенибизди бөлүшүп, Кыргызстандын кооздугун, жаратылышын жана көчмөн маданиятын дүйнө менен бөлүшкүбүз келет. Nomad Sky — бул жөн гана сайт эмес, бул биздин жүрөктөн чыккан чакырык."
+     data-ru="Мы — молодая семья, которая стремится вперёд. Нас объединяет любовь, путешествия и родина. Мы хотим показать красоту Кыргызстана, его природу и кочевую культуру всему миру. Nomad Sky — это не просто сайт, это зов из самого сердца."
+     data-en="We are a young couple driven by love, travel, and a deep connection to our homeland. Through Nomad Sky, we aim to share the breathtaking beauty of Kyrgyzstan — its nature, its nomadic spirit — with the world. This isn’t just a website — it’s a heartfelt calling.">Биз экөөбүз жаш үй-бүлөбүз...</p>
+</section>
+
+<!-- Private Tours -->
+<section id="private" class="section fade-in">
+  <h2 data-kg="Жеке турлар" data-ru="Индивидуальные туры" data-en="Private Tours">Жеке турлар</h2>
+  <p data-kg="Биз ар бир саякатчы үчүн өзгөчө маршрут түзөбүз. Сиздин кызыкчылыгыңызга жана убактыңызга жараша саякат пландарын ыңгайлаштырабыз."
+     data-ru="Мы подбираем индивидуальные маршруты под ваш стиль отдыха. Гибкий график и маршруты по вашим интересам."
+     data-en="We design tailor-made tours just for you — flexible, personalized adventures based on your time, interests, and pace.">Биз ар бир саякатчы үчүн...</p>
+</section>
+
+<!-- Our Tours -->
+<section id="tours" class="section fade-in">
+  <h2 data-kg="Биздин турлар" data-ru="Наши туры" data-en="Our Tours">Биздин турлар</h2>
+  <p data-kg="Биздин эң популярдуу багыттар — Иссык-Көл, Сон-Көл, Кел-Суу жана Ала-Көл. Ар бир тур — бул унутулгус тажрыйба."
+     data-ru="Наши топ-направления: Иссык-Куль, Сон-Куль, Кёль-Суу и Ала-Кёль. Каждый тур — это приключение."
+     data-en="Our most loved tours include Issyk-Kul, Son-Kul, Kel-Suu, and Ala-Kol. Each one is a unique experience to remember.">Биздин эң популярдуу багыттар...</p>
+</section>
+
+<!-- Why Us -->
+<section class="section fade-in">
+  <h2 data-kg="Эмне үчүн биз?" data-ru="Почему мы?" data-en="Why Us?">Эмне үчүн биз?</h2>
+  <ul>
+    <li data-kg="Жергиликтүү эксперт-гиддер" data-ru="Местные профессиональные гиды" data-en="Local expert guides">Жергиликтүү эксперт-гиддер</li>
+    <li data-kg="Ыңгайлуу транспорт жана жайгашуу" data-ru="Комфортный транспорт и жильё" data-en="Comfortable transport & accommodation">Ыңгайлуу транспорт жана жайгашуу</li>
+    <li data-kg="Жекелештирилген маршруттар" data-ru="Индивидуальные маршруты" data-en="Personalized itineraries">Жекелештирилген маршруттар</li>
+    <li data-kg="Коопсуздук жана жоопкерчилик" data-ru="Безопасность и ответственность" data-en="Safety & responsibility">Коопсуздук жана жоопкерчилик</li>
+    <li data-kg="Көп тилдүү кызмат" data-ru="Обслуживание на 3 языках" data-en="Multilingual service">Көп тилдүү кызмат</li>
+    <li data-kg="Ыраазычылык кепилдиги" data-ru="Гарантия довольства" data-en="Satisfaction guarantee">Ыраазычылык кепилдиги</li>
+  </ul>
+</section>
+
+<!-- Gallery -->
+<section id="gallery" class="section fade-in">
+  <h2 data-kg="Галерея" data-ru="Галерея" data-en="Gallery">Галерея</h2>
+  <div class="slider">
+    <picture>
+      <source srcset="images/gallery1-1200.webp?v=3" type="image/webp">
+      <img src="images/gallery1-1200.jpg?v=3" alt="Issyk-Kul" width="1600" height="1067" loading="lazy" decoding="async">
+    </picture>
+    <picture>
+      <source srcset="images/gallery2-1200.webp?v=3" type="image/webp">
+      <img src="images/gallery2-1200.jpg?v=3" alt="Kel-Suu" width="1600" height="1067" loading="lazy" decoding="async">
+    </picture>
+    <picture>
+      <source srcset="images/gallery3.webp?v=3" type="image/webp">
+      <img src="images/gallery3.jpg?v=3" alt="Son-Kul" width="656" height="523" loading="lazy" decoding="async">
+    </picture>
+    <picture>
+      <source srcset="images/gallery4-1200.webp?v=3" type="image/webp">
+      <img src="images/gallery4-1200.jpg?v=3" alt="Kel-Suu panorama" width="1600" height="900" loading="lazy" decoding="async">
+    </picture>
+  </div>
+</section>
+
+<!-- Reviews -->
+<section id="reviews" class="section fade-in">
+  <h2 data-kg="Пикирлер" data-ru="Отзывы" data-en="Reviews">Reviews</h2>
+  <div class="real-reviews">
+    <p>🇩🇪 Anna M. (Germany): “Three unforgettable days! Son-Kul, yurts, nature — perfect.”</p>
+    <p>🇺🇸 David L. (USA): “Kel-Suu tour was fantastic. Great guides and views.”</p>
+    <p>🇫🇷 Claire B. (France): “Une expérience inoubliable au Kirghizistan!”</p>
+    <p>🇯🇵 Takeshi K. (Japan): “Horse riding, yurts, stars at Issyk-Kul — magical!”</p>
+  </div>
+  <form id="reviewForm">
+    <input type="text" name="name" placeholder="Name" data-kg="Аты-жөнү" data-ru="Имя" data-en="Name" required />
+    <input type="text" name="country" placeholder="Country" data-kg="Өлкө" data-ru="Страна" data-en="Country" required />
+    <textarea name="message" placeholder="Message" data-kg="Кабар" data-ru="Сообщение" data-en="Message" required></textarea>
+    <button type="submit" class="btn" data-kg="Жөнөтүү" data-ru="Отправить" data-en="Send">Send</button>
+    <div id="reviewResponse" style="margin-top:10px;font-weight:bold;"></div>
+  </form>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="section fade-in">
+  <h2 data-kg="Суроо-жооптор" data-ru="Вопрос-ответ" data-en="FAQ">FAQ</h2>
+  <div class="faq-item"><p><strong>❓ <span data-kg="Тур канча убакытка созулат?" data-ru="Сколько длится тур?" data-en="How long is the tour?">How long is the tour?</span></strong></p><p><span data-kg="1–8 күн" data-ru="От 1 до 8 дней" data-en="1 to 8 days">1 to 8 days</span></p></div>
+  <div class="faq-item"><p><strong>❓ <span data-kg="Жаш балдар үчүн жеңилдиктер барбы?" data-ru="Есть ли скидки для детей?" data-en="Are there discounts for children?">Are there discounts for children?</span></strong></p><p><span data-kg="6–12 жаштагы балдар үчүн атайын баа каралган." data-ru="Для детей от 6 до 12 лет предусмотрена специальная, сниженная цена." data-en="Children aged 6–12 receive a special reduced price.">Children aged 6–12 receive a special reduced price.</span></p></div>
+  <div class="faq-item"><p><strong>❓ <span data-kg="Турду кантип брондосо болот?" data-ru="Как забронировать тур?" data-en="How to book a tour?">How to book a tour?</span></strong></p><p><span data-kg="Сиз брондоо формасын толтурсаңыз же Telegram аркылуу байланышсаңыз болот." data-ru="Вы можете заполнить форму бронирования или связаться через Telegram." data-en="You can fill out the booking form or contact us via Telegram.">You can fill out the booking form or contact us via Telegram.</span></p></div>
+  <div class="faq-item"><p><strong>❓ <span data-kg="Турларда тамак-аш камтылганбы?" data-ru="Включено ли питание во время тура?" data-en="Is food included in the tours?">Is food included in the tours?</span></strong></p><p><span data-kg="Ооба, көпчүлүк турларда үч маал тамак камтылган." data-ru="Да, в большинстве туров включено 3-разовое питание." data-en="Yes, most tours include 3 meals a day.">Yes, most tours include 3 meals a day.</span></p></div>
+  <div class="faq-item"><p><strong>❓ <span data-kg="Кандай кийим жана жабдуулар керек?" data-ru="Что взять с собой?" data-en="What should I bring?">What should I bring?</span></strong></p><p><span data-kg="Ыңгайлуу кийим, спорттук бут кийим, күндөн коргоочу каражаттар." data-ru="Удобную одежду, спортивную обувь, солнцезащитные средства." data-en="Comfortable clothes, hiking shoes, sun protection.">Comfortable clothes, hiking shoes, sun protection.</span></p></div>
+  <div class="faq-item"><p><strong>❓ <span data-kg="Канчалык эрте брондоо керек?" data-ru="Насколько заранее нужно бронировать?" data-en="How early should I book?">How early should I book?</span></strong></p><p><span data-kg="Атайын турлар үчүн — 1–2 жума мурун, популярдуу сезонго — мүмкүн болушунча эртерээк." data-ru="Для спецтуров — за 1–2 недели, в высокий сезон — как можно раньше." data-en="For special tours — 1–2 weeks in advance; for peak season — the earlier the better.">For special tours — 1–2 weeks in advance; for peak season — the earlier the better.</span></p></div>
+</section>
+
+<!-- Booking -->
+<section id="booking" class="section fade-in">
+  <h2 data-kg="Брондоо" data-ru="Бронирование" data-en="Booking">Booking</h2>
+  <form id="bookingForm">
+    <input type="text" name="name" placeholder="Name" data-kg="Аты-жөнү" data-ru="Имя" data-en="Name" required />
+    <input type="text" name="phone" placeholder="Phone" data-kg="Телефон" data-ru="Телефон" data-en="Phone" required />
+    <input type="text" name="tour" placeholder="Tour" data-kg="Саякат" data-ru="Тур" data-en="Tour" required />
+    <textarea name="message" placeholder="Message" data-kg="Кабар" data-ru="Сообщение" data-en="Message" required></textarea>
+    <button type="submit" class="btn" data-kg="Жөнөтүү" data-ru="Отправить" data-en="Send">Send</button>
+    <div id="bookingResponse" style="margin-top:10px;font-weight:bold;"></div>
+  </form>
+</section>
+
+<!-- Map -->
+<section id="map" class="section fade-in">
+  <h2 data-kg="Карта" data-ru="Карта" data-en="Map">Карта</h2>
+  <p data-kg="Биздин база — Кыргызстандын жүрөгүндө жайгашкан." data-ru="Наша база находится в самом сердце Кыргызстана." data-en="Our base is located in the heart of Kyrgyzstan."></p>
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d29106.108122472897!2d77.30240000000001!3d42.176007!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x388643d3e85cbcd5%3A0x3b122fd2a3d5479c!2sFairy%20Tale%20Canyon!5e0!3m2!1sru!2skg!4v1723023388340!5m2!1sru!2skg" width="100%" height="300" style="border:0" allowfullscreen loading="lazy"></iframe>
+</section>
+
+<!-- Contacts -->
+<section id="contact" class="section fade-in">
+  <h2 data-kg="Байланыш" data-ru="Контакты" data-en="Contacts">Contacts</h2>
+  <p>
+    <strong>Email:</strong> <a href="mailto:nomadsky09@gmail.com">nomadsky09@gmail.com</a><br />
+    <strong>WhatsApp:</strong>
+    <a href="https://wa.me/996501271111" target="_blank" rel="noopener">+996 501 271 111</a>,
+    <a href="https://wa.me/996503391111" target="_blank" rel="noopener">+996 503 391 111</a><br />
+    <strong>Telegram:</strong>
+    <a href="https://t.me/Issyk_kul_travels_bot" target="_blank" rel="noopener">@Issyk_kul_travels_bot</a>
+  </p>
+</section>
+
+<!-- Socials -->
+<section id="socials" class="footer-social section fade-in">
+  <h2 data-kg="Социалдык тармактар" data-ru="Социальные сети" data-en="Social Media">Social Media</h2>
+  <div class="social-icons">
+    <a href="https://www.instagram.com/nomadsky_travel" target="_blank" rel="noopener" class="social-link">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" width="32" height="32" loading="lazy" decoding="async" />
+      <span>Instagram</span>
+    </a>
+    <a href="https://t.me/Issyk_kul_travels_bot" target="_blank" rel="noopener" class="social-link">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" alt="Telegram" width="32" height="32" loading="lazy" decoding="async" />
+      <span>Telegram</span>
+    </a>
+  </div>
+</section>
+
+<!-- Bottom ornament -->
+<div class="ornament" aria-hidden="true">
+  <svg viewBox="0 0 1440 120" preserveAspectRatio="none" style="width:100%;height:60px">
+    <path fill="#8B0000" d="M0,0 C480,100 960,20 1440,100 L1440,120 L0,120 Z"></path>
+  </svg>
+</div>
+
+    </main>
+  </div><!-- /.ethno-wrap -->
+
+<script src="assets/js/app.min.js" defer></script>
+
+<script>
+if(!window.__NST_INIT__){
+  window.__NST_INIT__ = true;
+
+  // burger
+  const burger = document.querySelector('.burger');
+  const menu = document.getElementById('main-menu');
+  if (burger && menu) {
+    burger.addEventListener('click', () => {
+      const open = !menu.classList.contains('open');
+      menu.classList.toggle('open', open);
+      burger.setAttribute('aria-expanded', String(open));
+    });
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }));
+  }
+
+  // language
+  function setLang(lang){
+    try{ localStorage.setItem('lang', lang); }catch(e){}
+    document.documentElement.lang = lang;
+    document.querySelectorAll('.lang-btn').forEach(b=>b.classList.toggle('active', b.dataset.lang===lang));
+    document.querySelectorAll('[data-kg],[data-ru],[data-en]').forEach(el=>{
+      const txt = el.getAttribute('data-' + lang);
+      if (txt != null) el.innerHTML = txt;
+    });
+  }
+  document.querySelectorAll('.lang-btn').forEach(btn=>btn.addEventListener('click', ()=> setLang(btn.dataset.lang)));
+  setLang(localStorage.getItem('lang') || 'en');
+
+  // theme
+  document.querySelectorAll('.theme-btn').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      const theme = btn.dataset.theme;
+      if (theme === 'warm') document.documentElement.removeAttribute('data-theme');
+      else document.documentElement.setAttribute('data-theme', theme);
+      try{ localStorage.setItem('theme', theme); }catch(e){}
+      document.querySelectorAll('.theme-btn').forEach(b=>b.classList.toggle('active', b===btn));
+    });
+  });
+  (()=>{
+    const cur = localStorage.getItem('theme') || 'cool';
+    if (cur !== 'warm') document.documentElement.setAttribute('data-theme', cur);
+    document.querySelectorAll('.theme-btn').forEach(b=>b.classList.toggle('active', b.dataset.theme === cur));
+  })();
+}
+</script>
+
+<!-- === NST Telegram send (drop this before </body>) === -->
+<script>
+(() => {
+  const API = "/api/telegram";
+
+  function curLang(){
+    return localStorage.getItem("lang") || document.documentElement.lang || "en";
+  }
+  function msg(ok){
+    const l = curLang();
+    if(ok){
+      return l==="ru" ? "✅ Ваша заявка успешно отправлена!"
+           : l==="kg" ? "✅ Сиздин өтүнүч ийгиликтүү жөнөтүлдү!"
+                      : "✅ Your request has been sent successfully!";
+    } else {
+      return l==="ru" ? "❌ Ошибка. Попробуйте позже."
+           : l==="kg" ? "❌ Ката. Кийинчерээк аракет кылыңыз."
+                      : "❌ Error. Try again later.";
+    }
+  }
+
+  async function send(payload){
+    try{
+      const r = await fetch(API, {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify(payload)
+      });
+      return r.ok;
+    }catch(e){ return false; }
+  }
+
+  function attachBooking(){
+    const form = document.getElementById("bookingForm");
+    if(!form) return;
+    // ensure honeypot exists
+    if(!form.querySelector('input[name="website"]')){
+      const hp = document.createElement("input");
+      hp.type = "text"; hp.name = "website";
+      hp.style.position = "absolute"; hp.style.left = "-9999px";
+      hp.tabIndex = -1; hp.autocomplete = "off";
+      form.appendChild(hp);
+    }
+    form.addEventListener("submit", async (e)=>{
+      e.preventDefault();
+      const body = {
+        type: "booking",
+        name: form.name.value.trim(),
+        phone: form.phone.value.trim(),
+        tour: form.tour.value.trim(),
+        message: form.message.value.trim(),
+        website: (form.website && form.website.value) || ""
+      };
+      const ok = await send(body);
+      const el = document.getElementById("bookingResponse");
+      if(el) el.innerText = msg(ok);
+      if(ok) form.reset();
+    });
+  }
+
+  function attachReview(){
+    const form = document.getElementById("reviewForm");
+    if(!form) return;
+    if(!form.querySelector('input[name="website"]')){
+      const hp = document.createElement("input");
+      hp.type = "text"; hp.name = "website";
+      hp.style.position = "absolute"; hp.style.left = "-9999px";
+      hp.tabIndex = -1; hp.autocomplete = "off";
+      form.appendChild(hp);
+    }
+    form.addEventListener("submit", async (e)=>{
+      e.preventDefault();
+      const body = {
+        type: "review",
+        name: form.name.value.trim(),
+        country: form.country.value.trim(),
+        message: form.message.value.trim(),
+        website: (form.website && form.website.value) || ""
+      };
+      const ok = await send(body);
+      const el = document.getElementById("reviewResponse");
+      if(el) el.innerText = msg(ok);
+      if(ok) form.reset();
+    });
+  }
+
+  attachBooking();
+  attachReview();
+})();
+</script>
+<!-- === /NST Telegram send === -->
+
+<script>
+  // На всякий случай проявим контент,
+  // чтобы .fade-in не оставались прозрачными
+  document.querySelectorAll('.fade-in')
+    .forEach(el => el.classList.add('visible'));
+</script>
+
+<!-- Fallback: делегирование кликов по кнопкам языка, если основной код не сработал -->
+<script>
+(function(){
+  if (window.__NST_LANG_FIX__) return; window.__NST_LANG_FIX__ = 1;
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.lang-btn');
+    if (!btn) return;
+    var lang = btn.dataset.lang || 'en';
+    try { localStorage.setItem('lang', lang); } catch(e){}
+    document.documentElement.lang = lang;
+    document.querySelectorAll('.lang-btn').forEach(function(b){
+      b.classList.toggle('active', b.dataset.lang === lang);
+    });
+    document.querySelectorAll('[data-kg],[data-ru],[data-en]').forEach(function(el){
+      var txt = el.getAttribute('data-' + lang);
+      if (txt != null) el.innerHTML = txt;
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
